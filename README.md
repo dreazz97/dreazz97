@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Iuri, a self-taught full-stack developer based in Portugal 🇵🇹
+# 👋 Hi, I'm Iuri, a self-taught full-stack developer based in Portugal
 
 💻 Full-Stack Developer | ⚡ Cloud Native Enthusiast CKAD / CKA Certified | 🎮 Gamer in my free time  
 
@@ -40,5 +40,5 @@
 
 ## 🌐 Find Me Online  
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=fff&style=flat-square)](https://www.linkedin.com/in/iuri-peniche)  
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000?logo=vercel&logoColor=fff&style=flat-square)](https://dreazz97.github.io/portfolio) - Outdated
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000?logo=vercel&logoColor=fff&style=flat-square)](https://dreazz97.github.io/portfolio)
 [![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=fff&style=flat-square)](mailto:iuripeniche@hotmail.com)

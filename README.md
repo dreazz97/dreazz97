@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Iuri, a self-taught full-stack developer based in Portugal 🇵🇹
 
-💻 Full-Stack Developer | ⚡ Cloud Native Enthusiast | 🎮 Gamer in my free time  
+💻 Full-Stack Developer | ⚡ Cloud Native Enthusiast CKAD / CKA Certified | 🎮 Gamer in my free time  
 
 ---
 
